@@ -1,0 +1,32 @@
+<header>
+  <h1>🛍️ Online Sells Zone</h1>
+  <input type="text" placeholder="Search products...">
+</header>
+
+<section class="products">
+
+<div class="product">
+  <img src="https://via.placeholder.com/200" alt="Product">
+  <h3>Wireless Headphone</h3>
+  <p>৳1,500</p>
+  <button>Add to Cart</button>
+  <button>❤️ Wishlist</button>
+</div>
+
+<div class="product">
+  <img src="https://via.placeholder.com/200" alt="Product">
+  <h3>Smart Watch</h3>
+  <p>৳2,800</p>
+  <button>Add to Cart</button>
+  <button>❤️ Wishlist</button>
+</div>
+
+<div class="product">
+  <img src="https://via.placeholder.com/200" alt="Product">
+  <h3>Bluetooth Speaker</h3>
+  <p>৳1,200</p>
+  <button>Add to Cart</button>
+  <button>❤️ Wishlist</button>
+</div>
+
+</section>
